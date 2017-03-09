@@ -44,4 +44,4 @@ Html, bootstrap, python?
 NA
 
 #### PHYSICAL REQUIREMENTS (hardware requirements?)
-* This application should support up to concurrent 1000 users
+* This application should support up to concurrent 10,000 users
