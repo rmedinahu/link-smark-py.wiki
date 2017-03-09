@@ -39,8 +39,7 @@
 * Django framework 
 
 #### IMPLEMENTATION REQUIREMENTS (constraints on the way the software is built)
-* Html
-* Python
+* Html, Python, Django, Database, SQL
 
 #### INTERFACE REQUIREMENTS (interfaces with other systems?)
 NA
