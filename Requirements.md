@@ -34,11 +34,12 @@
 
 #### DESIGN REQUIREMENTS (design constraints?)
 * The program should be accessible on desktops and laptops 
-* The supporting platforms should include Microsoft, linux, and Mac
-* Bootstrap framework 
+* The supporting platforms should include Microsoft, Linux, and Mac
+* Django framework 
 
-#### IMPLEMENTATION REQUIREMENTS (contraints on the way the software is built)
-Html, bootstrap, python?
+#### IMPLEMENTATION REQUIREMENTS (constraints on the way the software is built)
+* Html
+* Python
 
 #### INTERFACE REQUIREMENTS (interfaces with other systems?)
 NA
