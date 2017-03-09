@@ -13,6 +13,7 @@
 * User creates account with email and password
 * User logs in with email and password
 * User imports only desired bookmarks
+* User filters bookmark through tag
 * User shares information on news feed
 * User follows other users
 * Login support (Personal Questions and Answers, etc….)
