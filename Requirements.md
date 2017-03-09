@@ -22,6 +22,7 @@
 #### RELIABILITY REQUIREMENTS (how reliable the system should be?)
 * The system should not import any bookmarks without the user’s approval
 * The system is accessible 24/7 (maintenance?)
+* Periodic maintenance should not interrupt system 
 
 #### PERFORMANCE REQUIREMENTS (how efficient should the system be?)
 * The system should not take more than a few seconds to a min to import bookmarks
