@@ -1,28 +1,46 @@
 *FURPS+*
 
 #### FUNCTIONAL REQUIREMENTS (what the program should do?)
-* list requirements here
+*Manage multiple user accounts
+*Allow the user to store internet bookmarks from any browser and share these with other application users.
+*Filter bookmarks into categories
+*Allow users to follow other users
+*Create a news feed indicating other user’s activity
+*Program should filter most frequently visited bookmarks
+
 
 #### USABILITY REQUIREMENTS (what the program should look like?)
-* list requirements here
+*User creates account with email and password
+*User logs in with email and password
+*User imports only desired bookmarks
+*User shares information on news feed
+*User follows other users
+*Login support (Personal Questions and Answers, etc….)
+
 
 #### RELIABILITY REQUIREMENTS (how reliable the system should be?)
-* list requirements here
+*The system should not import any bookmarks without the user’s approval
+*The system is accessible 24/7 (maintenance?)
 
 #### PERFORMANCE REQUIREMENTS (how efficient should the system be?)
-* list requirements here
+*The system should not take more than a few seconds to a min to import bookmarks
+*Users should be able to access accounts and all information quickly and with ease
+
 
 #### SUPPORTABILITY REQUIREMENTS (how easy should the be to support?)
-* list requirements here
+*Section for bug reports
+*Active email for bug 
 
 #### DESIGN REQUIREMENTS (design constraints?)
-* list requirements here
+*The program should be accessible on desktops and laptops 
+*The supporting platforms should include Microsoft, linux, and Mac
+*Bootstrap framework 
 
 #### IMPLEMENTATION REQUIREMENTS (contraints on the way the software is built)
-* list requirements here
+Html, bootstrap, python?
 
 #### INTERFACE REQUIREMENTS (interfaces with other systems?)
-* list requirements here
+NA
 
 #### PHYSICAL REQUIREMENTS (hardware requirements?)
-* list requirements here
+*This application should support up to concurrent 1000 users
