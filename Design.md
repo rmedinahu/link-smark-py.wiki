@@ -1,3 +1,2 @@
 CLASS DIAGRAMS
-
-![](http://imgur.com/a/xRUEX)
+![](https://drive.google.com/open?id=0B4sfX76jscr7QnRMM2c4TENmWUU)
