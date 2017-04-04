@@ -48,4 +48,4 @@ NA
 * This application should support up to concurrent 10,000 users
 
 CLASS DIAGRAMS
-![](http://imgur.com/a/R7BAQ)
+http://imgur.com/a/R7BAQ
