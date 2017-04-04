@@ -46,5 +46,3 @@ NA
 
 #### PHYSICAL REQUIREMENTS (hardware requirements?)
 * This application should support up to concurrent 10,000 users
-
-CLASS DIAGRAMS
